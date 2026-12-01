@@ -1,0 +1,1997 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="navy-glow">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Latihan ASAS IPS Kelas 8 SMP — Semester 1 (2026/2027)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+  :root,
+  [data-theme="navy-glow"] {
+    --bg-canvas: #070D1F;
+    --text-main: #E6F1FF;
+    --text-muted: #94A3B8;
+    --bg-card: #0F1B38;
+    --bg-panel: #152447;
+    --border-color: #233863;
+    --accent-primary: #38BDF8;
+    --accent-secondary: #818CF8;
+    --accent-soft: rgba(56, 189, 248, 0.14);
+    --accent-glow: 0 0 18px rgba(56, 189, 248, 0.22);
+    --btn-text: #061026;
+    --correct-bg: rgba(16, 185, 129, 0.16);
+    --correct-border: #10B981;
+    --correct-text: #34D399;
+    --wrong-bg: rgba(239, 68, 68, 0.16);
+    --wrong-border: #EF4444;
+    --wrong-text: #F87171;
+    --partial-bg: rgba(245, 158, 11, 0.16);
+    --partial-border: #F59E0B;
+    --partial-text: #FBBF24;
+  }
+
+  [data-theme="warm-paper"] {
+    --bg-canvas: #F6F4EE;
+    --text-main: #1E293B;
+    --text-muted: #475569;
+    --bg-card: #FFFFFF;
+    --bg-panel: #EFECE4;
+    --border-color: #CBD5E1;
+    --accent-primary: #2563EB;
+    --accent-secondary: #1D4ED8;
+    --accent-soft: rgba(37, 99, 235, 0.1);
+    --accent-glow: 0 2px 8px rgba(37, 99, 235, 0.12);
+    --btn-text: #FFFFFF;
+    --correct-bg: #DCFCE7;
+    --correct-border: #16A34A;
+    --correct-text: #15803D;
+    --wrong-bg: #FEE2E2;
+    --wrong-border: #DC2626;
+    --wrong-text: #B91C1C;
+    --partial-bg: #FEF3C7;
+    --partial-border: #D97706;
+    --partial-text: #B45309;
+  }
+
+  [data-theme="white-classic"] {
+    --bg-canvas: #FAFAFA;
+    --text-main: #111827;
+    --text-muted: #4B5563;
+    --bg-card: #FFFFFF;
+    --bg-panel: #F3F4F6;
+    --border-color: #D1D5DB;
+    --accent-primary: #1F2937;
+    --accent-secondary: #374151;
+    --accent-soft: rgba(31, 41, 55, 0.08);
+    --accent-glow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    --btn-text: #FFFFFF;
+    --correct-bg: #DCFCE7;
+    --correct-border: #16A34A;
+    --correct-text: #15803D;
+    --wrong-bg: #FEE2E2;
+    --wrong-border: #DC2626;
+    --wrong-text: #B91C1C;
+    --partial-bg: #FEF3C7;
+    --partial-border: #D97706;
+    --partial-text: #B45309;
+  }
+
+  [data-theme="bw-dark"] {
+    --bg-canvas: #0B0F14;
+    --text-main: #F3F4F6;
+    --text-muted: #9CA3AF;
+    --bg-card: #141923;
+    --bg-panel: #1F2633;
+    --border-color: #374151;
+    --accent-primary: #E5E7EB;
+    --accent-secondary: #9CA3AF;
+    --accent-soft: rgba(229, 231, 235, 0.12);
+    --accent-glow: 0 0 12px rgba(229, 231, 235, 0.15);
+    --btn-text: #0B0F14;
+    --correct-bg: rgba(16, 185, 129, 0.18);
+    --correct-border: #10B981;
+    --correct-text: #34D399;
+    --wrong-bg: rgba(239, 68, 68, 0.18);
+    --wrong-border: #EF4444;
+    --wrong-text: #F87171;
+    --partial-bg: rgba(245, 158, 11, 0.18);
+    --partial-border: #F59E0B;
+    --partial-text: #FBBF24;
+  }
+
+  [data-theme="dark-green"] {
+    --bg-canvas: #0D261D;
+    --text-main: #F1F7F4;
+    --text-muted: #A7C4B8;
+    --bg-card: #14362A;
+    --bg-panel: #1B4737;
+    --border-color: #2A634E;
+    --accent-primary: #6EE7B7;
+    --accent-secondary: #FDE68A;
+    --accent-soft: rgba(110, 231, 183, 0.14);
+    --accent-glow: 0 0 15px rgba(110, 231, 183, 0.18);
+    --btn-text: #081C15;
+    --correct-bg: rgba(16, 185, 129, 0.22);
+    --correct-border: #34D399;
+    --correct-text: #6EE7B7;
+    --wrong-bg: rgba(248, 113, 113, 0.2);
+    --wrong-border: #F87171;
+    --wrong-text: #FCA5A5;
+    --partial-bg: rgba(251, 191, 36, 0.2);
+    --partial-border: #FBBF24;
+    --partial-text: #FDE68A;
+  }
+
+  [data-theme="sepia-olive"] {
+    --bg-canvas: #FBF5E9;
+    --text-main: #2C241B;
+    --text-muted: #5C4E3E;
+    --bg-card: #FFFDF8;
+    --bg-panel: #F3EAD8;
+    --border-color: #D6C7B2;
+    --accent-primary: #3F6212;
+    --accent-secondary: #4D7C0F;
+    --accent-soft: rgba(63, 98, 18, 0.1);
+    --accent-glow: 0 2px 8px rgba(63, 98, 18, 0.12);
+    --btn-text: #FFFFFF;
+    --correct-bg: #DCFCE7;
+    --correct-border: #15803D;
+    --correct-text: #166534;
+    --wrong-bg: #FEE2E2;
+    --wrong-border: #B91C1C;
+    --wrong-text: #991B1B;
+    --partial-bg: #FEF3C7;
+    --partial-border: #B45309;
+    --partial-text: #92400E;
+  }
+
+  [data-theme="sky-mist"] {
+    --bg-canvas: #EFF6FF;
+    --text-main: #0F172A;
+    --text-muted: #475569;
+    --bg-card: #FFFFFF;
+    --bg-panel: #E0F2FE;
+    --border-color: #BAE6FD;
+    --accent-primary: #0284C7;
+    --accent-secondary: #0D9488;
+    --accent-soft: rgba(2, 132, 199, 0.1);
+    --accent-glow: 0 2px 10px rgba(2, 132, 199, 0.14);
+    --btn-text: #FFFFFF;
+    --correct-bg: #DCFCE7;
+    --correct-border: #16A34A;
+    --correct-text: #15803D;
+    --wrong-bg: #FEE2E2;
+    --wrong-border: #DC2626;
+    --wrong-text: #B91C1C;
+    --partial-bg: #FEF3C7;
+    --partial-border: #D97706;
+    --partial-text: #B45309;
+  }
+
+  [data-theme="sage-mint"] {
+    --bg-canvas: #F0F7F4;
+    --text-main: #1C2B25;
+    --text-muted: #4A6359;
+    --bg-card: #FFFFFF;
+    --bg-panel: #E2EFEA;
+    --border-color: #B7D4C8;
+    --accent-primary: #059669;
+    --accent-secondary: #D97706;
+    --accent-soft: rgba(5, 150, 105, 0.1);
+    --accent-glow: 0 2px 10px rgba(5, 150, 105, 0.14);
+    --btn-text: #FFFFFF;
+    --correct-bg: #D1FAE5;
+    --correct-border: #059669;
+    --correct-text: #065F46;
+    --wrong-bg: #FEE2E2;
+    --wrong-border: #DC2626;
+    --wrong-text: #991B1B;
+    --partial-bg: #FEF3C7;
+    --partial-border: #D97706;
+    --partial-text: #92400E;
+  }
+
+  [data-theme="lavender-indigo"] {
+    --bg-canvas: #F7F5FC;
+    --text-main: #1F1B2E;
+    --text-muted: #524B6E;
+    --bg-card: #FFFFFF;
+    --bg-panel: #EDE9FE;
+    --border-color: #DDD6FE;
+    --accent-primary: #4F46E5;
+    --accent-secondary: #7C3AED;
+    --accent-soft: rgba(79, 70, 229, 0.1);
+    --accent-glow: 0 2px 10px rgba(79, 70, 229, 0.14);
+    --btn-text: #FFFFFF;
+    --correct-bg: #DCFCE7;
+    --correct-border: #16A34A;
+    --correct-text: #15803D;
+    --wrong-bg: #FEE2E2;
+    --wrong-border: #DC2626;
+    --wrong-text: #B91C1C;
+    --partial-bg: #FEF3C7;
+    --partial-border: #D97706;
+    --partial-text: #B45309;
+  }
+
+  [data-theme="charcoal-amber"] {
+    --bg-canvas: #1C1917;
+    --text-main: #F5F5F4;
+    --text-muted: #A8A29E;
+    --bg-card: #292524;
+    --bg-panel: #36302E;
+    --border-color: #44403C;
+    --accent-primary: #F59E0B;
+    --accent-secondary: #FDE68A;
+    --accent-soft: rgba(245, 158, 11, 0.15);
+    --accent-glow: 0 0 15px rgba(245, 158, 11, 0.18);
+    --btn-text: #1C1917;
+    --correct-bg: rgba(16, 185, 129, 0.18);
+    --correct-border: #10B981;
+    --correct-text: #34D399;
+    --wrong-bg: rgba(239, 68, 68, 0.18);
+    --wrong-border: #EF4444;
+    --wrong-text: #F87171;
+    --partial-bg: rgba(245, 158, 11, 0.2);
+    --partial-border: #F59E0B;
+    --partial-text: #FDE68A;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Segoe UI', Roboto, system-ui, sans-serif;
+    background-color: var(--bg-canvas);
+    color: var(--text-main);
+    line-height: 1.65;
+    font-variant-numeric: tabular-nums;
+    transition: background-color 0.25s ease, color 0.25s ease;
+    padding-bottom: 80px;
+  }
+
+  /* Header Ultra-Minimalis */
+  .site-header {
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+    padding: 12px 16px;
+  }
+
+  .header-inner {
+    max-width: 820px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .title-group {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+  }
+
+  .title-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+
+  .badge-ta {
+    background: var(--accent-soft);
+    color: var(--accent-primary);
+    border: 1px solid var(--accent-primary);
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 2px 8px;
+    border-radius: 999px;
+    letter-spacing: 0.03em;
+  }
+
+  .main-title {
+    font-size: 1.12rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: var(--text-main);
+  }
+
+  .subtitle {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    font-weight: 500;
+  }
+
+  .wave-pill {
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    color: var(--accent-secondary);
+  }
+
+  /* Sticky Control Bar */
+  .sticky-bar {
+    position: sticky;
+    top: 0;
+    z-index: 90;
+    background-color: var(--bg-card);
+    border-bottom: 1px solid var(--border-color);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.15);
+    padding: 8px 14px;
+  }
+
+  .sticky-inner {
+    max-width: 820px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+
+  .nav-left, .nav-right {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .btn-ctrl {
+    background: var(--bg-panel);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    padding: 6px 11px;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    min-height: 36px;
+    transition: all 0.18s ease;
+  }
+
+  .btn-ctrl:hover {
+    border-color: var(--accent-primary);
+    background: var(--accent-soft);
+  }
+
+  .btn-submit {
+    background: #10B981;
+    color: #042F2E;
+    border: 1px solid #059669;
+    font-weight: 700;
+  }
+
+  .btn-submit:hover {
+    background: #34D399;
+    color: #022C22;
+  }
+
+  .timer-inline {
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    padding: 4px 8px;
+    border-radius: 8px;
+    font-size: 0.82rem;
+    font-weight: 700;
+  }
+
+  .timer-display {
+    color: var(--accent-primary);
+    min-width: 58px;
+    text-align: center;
+  }
+
+  .btn-mini {
+    background: transparent;
+    border: 1px solid var(--border-color);
+    color: var(--text-main);
+    border-radius: 5px;
+    padding: 2px 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+    min-height: 26px;
+  }
+
+  .btn-mini:hover {
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+  }
+
+  .theme-select {
+    background: var(--bg-panel);
+    color: var(--text-main);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 5px 8px;
+    font-family: inherit;
+    font-size: 0.78rem;
+    font-weight: 600;
+    min-height: 36px;
+    max-width: 155px;
+    cursor: pointer;
+  }
+
+  /* Peta Nomor Drawer */
+  .map-drawer {
+    max-width: 820px;
+    margin: 12px auto 0;
+    padding: 0 14px;
+    display: none;
+  }
+
+  .map-drawer.open {
+    display: block;
+  }
+
+  .map-box {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 14px;
+  }
+
+  .map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    font-size: 0.78rem;
+    margin-bottom: 12px;
+    color: var(--text-muted);
+  }
+
+  .leg-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .leg-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 3px;
+    border: 1px solid var(--border-color);
+    display: inline-block;
+  }
+
+  .leg-dot.belum { background: var(--bg-panel); }
+  .leg-dot.terisi { background: var(--accent-primary); border-color: var(--accent-primary); }
+  .leg-dot.benar { background: #10B981; border-color: #10B981; }
+  .leg-dot.salah { background: #EF4444; border-color: #EF4444; }
+  .leg-dot.kurang { background: #F59E0B; border-color: #F59E0B; }
+  .leg-dot.locked { background: transparent; opacity: 0.45; border-style: dashed; }
+
+  .map-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(38px, 1fr));
+    gap: 6px;
+  }
+
+  .map-num {
+    height: 36px;
+    border-radius: 7px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-panel);
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: 0.82rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .map-num.terisi {
+    background: var(--accent-soft);
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+  }
+
+  .map-num.benar {
+    background: var(--correct-bg);
+    border-color: var(--correct-border);
+    color: var(--correct-text);
+  }
+
+  .map-num.salah {
+    background: var(--wrong-bg);
+    border-color: var(--wrong-border);
+    color: var(--wrong-text);
+  }
+
+  .map-num.kurang {
+    background: var(--partial-bg);
+    border-color: var(--partial-border);
+    color: var(--partial-text);
+  }
+
+  .map-num.pending-wave {
+    opacity: 0.42;
+    border-style: dashed;
+    cursor: not-allowed;
+  }
+
+  /* Floating Draggable Timer Compact */
+  .floating-timer {
+    position: fixed;
+    right: 12px;
+    top: 115px;
+    z-index: 95;
+    background: rgba(15, 27, 56, 0.62);
+    backdrop-filter: blur(6px);
+    -webkit-backdrop-filter: blur(6px);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 5px 9px;
+    cursor: grab;
+    user-select: none;
+    touch-action: none;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+  }
+
+  [data-theme="warm-paper"] .floating-timer,
+  [data-theme="white-classic"] .floating-timer,
+  [data-theme="sepia-olive"] .floating-timer,
+  [data-theme="sky-mist"] .floating-timer,
+  [data-theme="sage-mint"] .floating-timer,
+  [data-theme="lavender-indigo"] .floating-timer {
+    background: rgba(255, 255, 255, 0.72);
+  }
+
+  .floating-timer:active {
+    cursor: grabbing;
+  }
+
+  .ft-label {
+    font-size: 0.6rem;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+    color: var(--text-muted);
+    line-height: 1.1;
+  }
+
+  .ft-time {
+    font-size: 0.88rem;
+    font-weight: 800;
+    color: var(--accent-primary);
+    line-height: 1.25;
+  }
+
+  /* Main Container */
+  .main-container {
+    width: 96%;
+    max-width: 820px;
+    margin: 20px auto;
+  }
+
+  /* Score Summary Banner */
+  .score-panel {
+    display: none;
+    background: var(--bg-card);
+    border: 2px solid var(--accent-primary);
+    box-shadow: var(--accent-glow);
+    border-radius: 14px;
+    padding: 18px 20px;
+    margin-bottom: 24px;
+  }
+
+  .score-panel.show {
+    display: block;
+  }
+
+  .score-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 12px;
+    margin-top: 12px;
+  }
+
+  .score-stat {
+    background: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    border-radius: 10px;
+    padding: 10px 12px;
+    text-align: center;
+  }
+
+  .score-stat .val {
+    font-size: 1.4rem;
+    font-weight: 800;
+    color: var(--accent-primary);
+  }
+
+  .score-stat .lbl {
+    font-size: 0.78rem;
+    color: var(--text-muted);
+    font-weight: 600;
+  }
+
+  /* Question Card */
+  .q-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    padding: 20px;
+    margin-bottom: 22px;
+    transition: border-color 0.2s ease;
+  }
+
+  .q-card.card-correct {
+    border-color: var(--correct-border);
+  }
+
+  .q-card.card-wrong {
+    border-color: var(--wrong-border);
+  }
+
+  .q-card.card-partial {
+    border-color: var(--partial-border);
+  }
+
+  .q-meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .q-num-badge {
+    font-weight: 800;
+    font-size: 0.92rem;
+    color: var(--accent-primary);
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-primary);
+    padding: 3px 10px;
+    border-radius: 7px;
+  }
+
+  .q-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .tag-pill {
+    font-size: 0.74rem;
+    font-weight: 700;
+    padding: 3px 9px;
+    border-radius: 6px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    color: var(--text-muted);
+  }
+
+  /* Stimulus & Typography Scale */
+  .stimulus-box {
+    background: var(--bg-panel);
+    border-left: 3px solid var(--accent-secondary);
+    border-radius: 8px;
+    padding: 14px 16px;
+    margin-bottom: 15px;
+    font-size: calc(17px * var(--font-scale, 1));
+    line-height: 1.7;
+    max-width: 75ch;
+  }
+
+  .stimulus-box p + p {
+    margin-top: 10px;
+  }
+
+  .table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 10px 0;
+  }
+
+  .stim-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: calc(15.5px * var(--font-scale, 1));
+  }
+
+  .stim-table th, .stim-table td {
+    border: 1px solid var(--border-color);
+    padding: 8px 11px;
+    text-align: left;
+  }
+
+  .stim-table th {
+    background: var(--bg-card);
+    font-weight: 700;
+    color: var(--accent-primary);
+  }
+
+  .q-stem {
+    font-size: calc(17.5px * var(--font-scale, 1));
+    font-weight: 700;
+    line-height: 1.6;
+    margin-bottom: 14px;
+    max-width: 75ch;
+  }
+
+  .q-instruction {
+    font-size: calc(14.5px * var(--font-scale, 1));
+    color: var(--text-muted);
+    font-style: italic;
+    margin-bottom: 12px;
+  }
+
+  /* Options List */
+  .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .opt-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--bg-panel);
+    border: 1.5px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px 14px;
+    min-height: 48px;
+    cursor: pointer;
+    font-size: calc(16px * var(--font-scale, 1));
+    line-height: 1.55;
+    transition: border-color 0.16s ease, background-color 0.16s ease, box-shadow 0.16s ease;
+  }
+
+  .opt-card:hover {
+    border-color: var(--accent-primary);
+  }
+
+  .opt-card.selected {
+    background: var(--accent-soft);
+    border-color: var(--accent-primary);
+    box-shadow: var(--accent-glow);
+  }
+
+  .opt-card.res-correct {
+    background: var(--correct-bg) !important;
+    border-color: var(--correct-border) !important;
+    box-shadow: none !important;
+  }
+
+  .opt-card.res-wrong {
+    background: var(--wrong-bg) !important;
+    border-color: var(--wrong-border) !important;
+    box-shadow: none !important;
+  }
+
+  .opt-key {
+    flex-shrink: 0;
+    width: 28px;
+    height: 28px;
+    border-radius: 6px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 0.88rem;
+    margin-top: 1px;
+  }
+
+  .opt-card.selected .opt-key {
+    background: var(--accent-primary);
+    color: var(--btn-text);
+    border-color: var(--accent-primary);
+  }
+
+  .opt-card.res-correct .opt-key {
+    background: #10B981;
+    color: #022C22;
+    border-color: #10B981;
+  }
+
+  .opt-card.res-wrong .opt-key {
+    background: #EF4444;
+    color: #FFFFFF;
+    border-color: #EF4444;
+  }
+
+  /* Matching (Menjodohkan) */
+  .match-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .match-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: var(--bg-panel);
+    border: 1.5px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px 14px;
+    min-height: 48px;
+  }
+
+  .match-row.selected {
+    border-color: var(--accent-primary);
+    background: var(--accent-soft);
+  }
+
+  .match-row.res-correct {
+    background: var(--correct-bg);
+    border-color: var(--correct-border);
+  }
+
+  .match-row.res-wrong {
+    background: var(--wrong-bg);
+    border-color: var(--wrong-border);
+  }
+
+  .match-left {
+    flex: 1 1 320px;
+    font-size: calc(16px * var(--font-scale, 1));
+  }
+
+  .match-select {
+    flex: 1 1 240px;
+    min-height: 44px;
+    padding: 8px 10px;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-card);
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: calc(15px * var(--font-scale, 1));
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  /* Benar - Salah (B-S) */
+  .bs-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    background: var(--bg-panel);
+    border: 1.5px solid var(--border-color);
+    border-radius: 10px;
+    padding: 12px 14px;
+    min-height: 48px;
+  }
+
+  .bs-row.res-correct {
+    background: var(--correct-bg);
+    border-color: var(--correct-border);
+  }
+
+  .bs-row.res-wrong {
+    background: var(--wrong-bg);
+    border-color: var(--wrong-border);
+  }
+
+  .bs-text {
+    flex: 1 1 360px;
+    font-size: calc(16px * var(--font-scale, 1));
+  }
+
+  .bs-btns {
+    display: flex;
+    gap: 8px;
+  }
+
+  .bs-btn {
+    min-width: 78px;
+    min-height: 42px;
+    padding: 6px 12px;
+    border-radius: 8px;
+    border: 1.5px solid var(--border-color);
+    background: var(--bg-card);
+    color: var(--text-main);
+    font-family: inherit;
+    font-weight: 700;
+    font-size: 0.9rem;
+    cursor: pointer;
+  }
+
+  .bs-btn.active {
+    background: var(--accent-soft);
+    border-color: var(--accent-primary);
+    color: var(--accent-primary);
+    box-shadow: var(--accent-glow);
+  }
+
+  /* Isian Singkat */
+  .isian-input {
+    width: 100%;
+    min-height: 48px;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1.5px solid var(--border-color);
+    background: var(--bg-panel);
+    color: var(--text-main);
+    font-family: inherit;
+    font-size: calc(16px * var(--font-scale, 1));
+    font-weight: 600;
+  }
+
+  .isian-input:focus {
+    outline: none;
+    border-color: var(--accent-primary);
+    box-shadow: var(--accent-glow);
+  }
+
+  /* Pembahasan Box */
+  .explanation-box {
+    display: none;
+    margin-top: 16px;
+    padding: 14px 16px;
+    border-radius: 10px;
+    background: var(--bg-panel);
+    border: 1px solid var(--border-color);
+    font-size: calc(15px * var(--font-scale, 1));
+    line-height: 1.65;
+  }
+
+  .explanation-box.show {
+    display: block;
+  }
+
+  .exp-header {
+    font-weight: 800;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .wave-footer-note {
+    background: var(--bg-card);
+    border: 1px dashed var(--accent-secondary);
+    border-radius: 12px;
+    padding: 16px;
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+  }
+
+  @media (max-width: 600px) {
+    .main-title { font-size: 1rem; }
+    .floating-timer { top: auto; bottom: 12px; right: 10px; }
+    .q-card { padding: 15px; }
+  }
+
+  @media print {
+    body {
+      background: #FFFFFF !important;
+      color: #000000 !important;
+      padding-bottom: 0;
+    }
+    .sticky-bar, .floating-timer, .map-drawer, .wave-footer-note {
+      display: none !important;
+    }
+    .site-header {
+      background: #FFFFFF !important;
+      border-bottom: 2px solid #000000 !important;
+    }
+    .q-card {
+      background: #FFFFFF !important;
+      border: 1px solid #333333 !important;
+      break-inside: avoid;
+      page-break-inside: avoid;
+      margin-bottom: 14px;
+    }
+    .stimulus-box, .opt-card, .match-row, .bs-row {
+      background: #F8FAFC !important;
+      border-color: #64748B !important;
+      color: #000000 !important;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <div class="title-group">
+      <div class="title-row">
+        <span class="badge-ta">TA 2026/2027</span>
+        <h1 class="main-title">IPS / Ilmu Pengetahuan Sosial Kelas 8 SMP — ala Pak @proyek 08986886061</h1>
+      </div>
+      <div class="subtitle">Kurikulum Merdeka • Bab 1–3 • 50 Soal Standar Kisi-Kisi</div>
+    </div>
+    <div class="wave-pill">Gelombang 1 / 2 (No. 1–25)</div>
+  </div>
+</header>
+
+<nav class="sticky-bar" aria-label="Navigasi Kuis">
+  <div class="sticky-inner">
+    <div class="nav-left">
+      <button type="button" class="btn-ctrl" id="btnProgress" onclick="toggleMap()">
+        Terjawab: <span id="answeredCount">0</span> / 50
+      </button>
+      <button type="button" class="btn-ctrl" id="btnToggleMap" onclick="toggleMap()">
+        Peta Nomor (1–50)
+      </button>
+      <button type="button" class="btn-ctrl btn-submit" id="btnGradeAll" onclick="gradeAll()">
+        Selesai &amp; Koreksi Semua
+      </button>
+    </div>
+    <div class="nav-right">
+      <div class="timer-inline" title="Timer 100 Menit">
+        <span>⏱</span>
+        <span class="timer-display" id="topTimer">100:00</span>
+        <button type="button" class="btn-mini" id="btnPauseTimer" onclick="togglePauseTimer()" title="Jeda / Lanjut">Jeda</button>
+        <button type="button" class="btn-mini" onclick="resetTimer()" title="Reset Timer">Reset</button>
+      </div>
+      <div class="btn-ctrl" style="padding: 2px 6px; gap: 3px;" aria-label="Ukuran Huruf">
+        <button type="button" class="btn-mini" onclick="adjustFont(-0.08)">A-</button>
+        <button type="button" class="btn-mini" onclick="adjustFont(0)">A</button>
+        <button type="button" class="btn-mini" onclick="adjustFont(0.08)">A+</button>
+      </div>
+      <select class="theme-select" id="themeSwitcher" aria-label="Pilih Tema Warna" onchange="setTheme(this.value)">
+        <option value="navy-glow">5. Dark Navy Glow</option>
+        <option value="warm-paper">1. Warm Paper &amp; Slate</option>
+        <option value="white-classic">2. White &amp; Black Classic</option>
+        <option value="bw-dark">3. Monochrome Dark</option>
+        <option value="dark-green">4. Dark Green &amp; White</option>
+        <option value="sepia-olive">6. Soft Cream Sepia</option>
+        <option value="sky-mist">7. Calm Sky Blue</option>
+        <option value="sage-mint">8. Sage Mint &amp; Charcoal</option>
+        <option value="lavender-indigo">9. Warm Lavender</option>
+        <option value="charcoal-amber">10. Charcoal &amp; Amber</option>
+      </select>
+    </div>
+  </div>
+</nav>
+
+<div class="map-drawer" id="mapDrawer">
+  <div class="map-box">
+    <div class="map-legend">
+      <span class="leg-item"><i class="leg-dot belum"></i> Belum</span>
+      <span class="leg-item"><i class="leg-dot terisi"></i> Terisi</span>
+      <span class="leg-item"><i class="leg-dot benar"></i> Benar</span>
+      <span class="leg-item"><i class="leg-dot salah"></i> Salah</span>
+      <span class="leg-item"><i class="leg-dot kurang"></i> Kurang</span>
+      <span class="leg-item"><i class="leg-dot locked"></i> Gelombang 2 (26–50)</span>
+    </div>
+    <div class="map-grid" id="mapGrid"></div>
+  </div>
+</div>
+
+<div class="floating-timer" id="floatingTimer" title="Geser kotak timer ini">
+  <div class="ft-label">TIME LEFT</div>
+  <div class="ft-time" id="floatTimerText">100:00</div>
+</div>
+
+<main class="main-container">
+  <section class="score-panel" id="scorePanel" aria-live="polite">
+    <h2 style="font-size:1.15rem; font-weight:800;">Hasil Evaluasi Latihan ASAS (Gelombang 1: Nomor 1–25)</h2>
+    <p style="font-size:0.86rem; color:var(--text-muted); margin-top:2px;">Skor dihitung berdasarkan 25 butir soal aktif pada Gelombang 1.</p>
+    <div class="score-grid">
+      <div class="score-stat"><div class="val" id="statScore">0</div><div class="lbl">Nilai (Skala 100)</div></div>
+      <div class="score-stat"><div class="val" id="statCorrect" style="color:var(--correct-text);">0</div><div class="lbl">Benar</div></div>
+      <div class="score-stat"><div class="val" id="statPartial" style="color:var(--partial-text);">0</div><div class="lbl">Kurang / Sebagian</div></div>
+      <div class="score-stat"><div class="val" id="statWrong" style="color:var(--wrong-text);">0</div><div class="lbl">Salah / Kosong</div></div>
+    </div>
+  </section>
+
+  <div id="questionsContainer"></div>
+
+  <div class="wave-footer-note">
+    <strong>Akhir Gelombang 1 (Soal Nomor 1–25)</strong><br>
+    Soal Nomor 26–50 akan ditambahkan pada Gelombang 2 sesuai pemetaan kisi-kisi ASAS Semester 1.
+  </div>
+</main>
+
+<script>
+const TOTAL_PACKET_QUESTIONS = 50;
+
+const QUESTIONS_DATA = [
+  {
+    number: 1,
+    type: "PG",
+    cognitive: "C3",
+    topic: "Kondisi Geografis & Letak Astronomis ASEAN",
+    stimulus: "Indonesia dan negara-negara anggota ASEAN terletak pada posisi silang di antara dua benua (Benua Asia dan Benua Australia) serta dua samudra (Samudra Hindia dan Samudra Pasifik). Secara astronomis, kawasan Asia Tenggara membentang dari 28° LU hingga 11° LS dan 93° BT hingga 141° BT.",
+    question: "Dampak utama letak astronomis kawasan Asia Tenggara terhadap kondisi iklim sebagian besar negara-negara anggota ASEAN adalah ....",
+    options: [
+      { key: "A", text: "memiliki empat musim dengan perbedaan suhu ekstrem antara musim dingin dan musim panas" },
+      { key: "B", text: "beriklim tropis dengan curah hujan tinggi dan penyinaran matahari sepanjang tahun" },
+      { key: "C", text: "didominasi iklim gurun kering karena berada pada zona turunnya massa udara subtropis" },
+      { key: "D", text: "mengalami iklim kontinental dengan angin siklon kutub pada pertengahan tahun" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Sebagian besar wilayah negara-negara ASEAN berada di antara 23,5° LU dan 23,5° LS (zona lintang rendah), sehingga beriklim tropis dengan karakteristik curah hujan tinggi, kelembapan tinggi, dan penyinaran matahari sepanjang tahun (kecuali bagian paling utara Myanmar yang beriklim subtropis). Opsi A dan D merupakan ciri lintang sedang/tinggi, sedangkan opsi C merupakan ciri wilayah gurun seperti pedalaman Australia."
+  },
+  {
+    number: 2,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Karakteristik Fisik Negara-Negara ASEAN",
+    stimulus: "<div class='table-wrap'><table class='stim-table'><thead><tr><th>Negara</th><th>Karakteristik Wilayah</th></tr></thead><tbody><tr><td>Laos</td><td>Satu-satunya negara ASEAN yang tidak memiliki wilayah laut (landlocked country)</td></tr><tr><td>Singapura</td><td>Luas wilayah ±728 km², miskin sumber daya tambang, posisi strategis di Selat Malaka</td></tr><tr><td>Indonesia</td><td>Negara kepulauan terbesar di ASEAN dengan kekayaan mineral dan hutan tropis luas</td></tr><tr><td>Thailand</td><td>Memiliki dataran rendah subur di lembah Sungai Chao Phraya</td></tr></tbody></table></div>",
+    question: "Berdasarkan analisis tabel karakteristik wilayah di atas, strategi pembangunan ekonomi yang paling rasional dilakukan oleh Singapura untuk mengatasi keterbatasan sumber daya alamnya adalah ....",
+    options: [
+      { key: "A", text: "memperluas lahan pertanian pangan di kawasan pesisir untuk swasembada beras" },
+      { key: "B", text: "mengandalkan ekspor bahan mentah hasil pertambangan ke negara tetangga" },
+      { key: "C", text: "mengembangkan sektor jasa perdagangan internasional, pelabuhan transit, dan industri berteknologi tinggi" },
+      { key: "D", text: "membangun bendungan pembangkit listrik tenaga air raksasa di sungai-sungai besar pedalaman" }
+    ],
+    answer: "C",
+    explanation: "<strong>Kunci: C</strong><br>Singapura memiliki luas daratan sangat terbatas dan hampir tidak memiliki sumber daya tambang maupun lahan pertanian luas. Namun, posisinya berada di jalur pelayaran internasional Selat Malaka. Oleh karena itu, Singapura mengoptimalkan keunggulan lokasi melalui sektor jasa keuangan, pelabuhan transit internasional, perdagangan, dan industri berteknologi tinggi. Opsi A, B, dan D tidak sesuai dengan kondisi fisik Singapura."
+  },
+  {
+    number: 3,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Faktor Pendorong & Penghambat Kerja Sama ASEAN",
+    stimulus: "Negara-negara di kawasan Asia Tenggara memiliki banyak kesamaan latar belakang sejarah sebagai negara yang pernah mengalami penjajahan bangsa Barat (kecuali Thailand) serta berada dalam satu kawasan geografis yang sama. Di sisi lain, struktur ekspor sebagian besar negara ASEAN masih bertumpu pada komoditas pertanian dan bahan mentah yang serupa.",
+    question: "Berdasarkan wacana tersebut, faktor yang berpotensi menjadi penghambat dalam meningkatkan volume perdagangan intra-ASEAN adalah ....",
+    options: [
+      { key: "A", text: "kesamaan letak geografis di jalur pelayaran internasional" },
+      { key: "B", text: "kesamaan jenis sumber daya alam dan komoditas ekspor utama antarnegara anggota" },
+      { key: "C", text: "kesamaan nasib sejarah sebagai bangsa yang memperjuangkan kemerdekaan" },
+      { key: "D", text: "perbedaan sistem pemerintahan antara negara kerajaan dan republik" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Salah satu faktor penghambat kerja sama ekonomi ASEAN adalah kesamaan sumber daya alam dan produk unggulan (seperti karet, kelapa sawit, kopi, dan beras). Karena banyak negara memproduksi komoditas yang sama, mereka cenderung saling bersaing di pasar ekspor global dibandingkan saling mengimpor komoditas tersebut satu sama lain. Opsi A dan C justru merupakan faktor pendorong kerja sama."
+  },
+  {
+    number: 4,
+    type: "PGK",
+    cognitive: "C4",
+    topic: "Bentuk Kerja Sama ASEAN di Berbagai Bidang",
+    stimulus: "Untuk mempererat integrasi kawasan Asia Tenggara, negara-negara anggota ASEAN menyelenggarakan berbagai program kerja sama konkret di bidang ekonomi, sosial, budaya, politik, dan pendidikan.",
+    question: "Manakah pernyataan berikut yang merupakan bentuk kerja sama nyata antarnegara ASEAN di bidang ekonomi dan pendidikan? (Pilih dua jawaban yang benar)",
+    options: [
+      { key: "A", text: "Pembentukan kawasan perdagangan bebas ASEAN Free Trade Area (AFTA) untuk menurunkan tarif bea masuk" },
+      { key: "B", text: "Penandatanganan Traktat Bantuan Hukum Timbal Balik di Bidang Pidana (MLAT)" },
+      { key: "C", text: "Penawaran beasiswa pendidikan melalui ASEAN Council of Teachers (ACT) dan pertukaran pelajar" },
+      { key: "D", text: "Penyelenggaraan pesta olahraga dua tahun sekali SEA Games bagi atlet Asia Tenggara" }
+    ],
+    answer: ["A", "C"],
+    explanation: "<strong>Kunci: A dan C</strong><br><ul><li><strong>A benar:</strong> AFTA merupakan wujud kerja sama ASEAN di bidang ekonomi untuk meningkatkan daya saing produk kawasan melalui penghapusan/penurunan tarif bea masuk.</li><li><strong>C benar:</strong> ASEAN Council of Teachers (ACT) dan program beasiswa/pertukaran pelajar merupakan bentuk kerja sama di bidang pendidikan.</li><li><strong>B salah:</strong> MLAT termasuk kerja sama bidang politik dan keamanan.</li><li><strong>D salah:</strong> SEA Games termasuk kerja sama bidang sosial dan budaya.</li></ul>"
+  },
+  {
+    number: 5,
+    type: "PG",
+    cognitive: "C3",
+    topic: "Pengaruh Perubahan Ruang & Interaksi Antarruang Akibat Faktor Alam",
+    stimulus: "Kawasan Asia Tenggara terletak pada pertemuan tiga lempeng tektonik utama dunia, yaitu Lempeng Eurasia, Lempeng Indo-Australia, dan Lempeng Pasifik. Kondisi geologis ini menyebabkan kawasan ASEAN memiliki banyak gunung api aktif dan rawan gempa bumi maupun tsunami.",
+    question: "Bentuk interaksi keruangan antarnegara ASEAN sebagai respons positif terhadap kondisi geologis rawan bencana tersebut adalah ....",
+    options: [
+      { key: "A", text: "pembentukan ASEAN Coordinating Centre for Humanitarian Assistance on Disaster Management (AHA Centre) untuk koordinasi bantuan bencana" },
+      { key: "B", text: "penghentian seluruh jalur pelayaran niaga di Selat Sunda dan Laut Andaman sepanjang tahun" },
+      { key: "C", text: "pemindahan seluruh pusat industri manufaktur ASEAN ke wilayah pegunungan tinggi" },
+      { key: "D", text: "penutupan perbatasan negara bagi tim relawan kemanusiaan dari negara tetangga" }
+    ],
+    answer: "A",
+    explanation: "<strong>Kunci: A</strong><br>Kerentanan geologis mendorong negara-negara ASEAN membentuk lembaga koordinasi penanggulangan bencana regional seperti AHA Centre serta kesepakatan AADMER untuk mempercepat pengiriman bantuan kemanusiaan, pertukaran informasi peringatan dini, dan rehabilitasi pascabencana antarnegara anggota."
+  },
+  {
+    number: 6,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Pengaruh Perkembangan IPTEK terhadap Perubahan Ruang",
+    stimulus: "Kemajuan teknologi transportasi udara berbiaya rendah (low-cost carrier) dan jaringan internet berkecepatan tinggi telah menghubungkan kota-kota utama di Asia Tenggara seperti Jakarta, Kuala Lumpur, Singapura, dan Bangkok dalam hitungan jam maupun detik.",
+    question: "Analisis dampak langsung dari perkembangan teknologi transportasi dan komunikasi tersebut terhadap interaksi antarruang di ASEAN adalah ....",
+    options: [
+      { key: "A", text: "meningkatnya biaya distribusi barang sehingga perdagangan antarnegara menurun drastis" },
+      { key: "B", text: "menurunnya mobilitas wisatawan mancanegara karena masyarakat cukup berwisata secara virtual" },
+      { key: "C", text: "meningkatnya intensitas arus barang, jasa, modal, serta mobilitas penduduk lintas negara ASEAN" },
+      { key: "D", text: "berkurangnya kebutuhan kerja sama regulasi penerbangan dan keamanan siber antarnegara" }
+    ],
+    answer: "C",
+    explanation: "<strong>Kunci: C</strong><br>Kemajuan teknologi transportasi dan komunikasi memangkas hambatan jarak dan waktu, sehingga mobilitas manusia (wisatawan, pekerja, pelajar) serta arus perdagangan barang dan jasa lintas negara ASEAN meningkat pesat."
+  },
+  {
+    number: 7,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Pengaruh Konversi Lahan Pertanian ke Industri & Permukiman",
+    stimulus: "Di sejumlah wilayah pinggiran kota besar di Indonesia dan negara ASEAN lainnya (seperti kawasan Jabodetabek maupun Sleman bagian selatan), banyak lahan sawah irigasi teknis yang mengalami alih fungsi lahan menjadi kawasan industri, perumahan, dan pusat komersial.",
+    question: "Dampak jangka panjang yang paling mengkhawatirkan dari masifnya konversi lahan pertanian menjadi lahan industri dan permukiman terhadap ketahanan wilayah adalah ....",
+    options: [
+      { key: "A", text: "meningkatnya luas daerah resapan air hujan sehingga banjir dapat dicegah sepenuhnya" },
+      { key: "B", text: "berkurangnya produksi pangan lokal dan meningkatnya ketergantungan impor bahan pangan" },
+      { key: "C", text: "bertambahnya jumlah tenaga kerja muda yang tertarik bekerja di sektor pertanian tradisional" },
+      { key: "D", text: "menurunnya harga tanah di sekitar kawasan permukiman dan industri baru" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Konversi lahan pertanian subur menjadi permukiman dan industri secara permanen mengurangi luas panen dan kapasitas produksi pangan nasional, yang pada jangka panjang memicu kerawanan pangan serta ketergantungan pada impor beras/pangan dari negara lain. Selain itu, alih fungsi lahan mengurangi daerah resapan air dan menggeser mata pencaharian petani."
+  },
+  {
+    number: 8,
+    type: "BS",
+    cognitive: "C4",
+    topic: "Interaksi Antarnegara ASEAN & Pemberlakuan MEA",
+    stimulus: "Pemberlakuan Masyarakat Ekonomi ASEAN (MEA) membuka arus bebas barang, jasa, investasi, dan tenaga kerja terampil di sepuluh negara anggota ASEAN.",
+    question: "Tentukan apakah setiap pernyataan berikut BENAR atau SALAH terkait dampak pemberlakuan MEA bagi Indonesia!",
+    statements: [
+      { text: "Pemberlakuan MEA menuntut peningkatan kualitas sumber daya manusia Indonesia agar mampu bersaing dengan tenaga kerja terampil dari negara ASEAN lainnya.", answer: "Benar" },
+      { text: "MEA melarang pelaku UMKM Indonesia mengekspor produk kerajinan dan kuliner ke negara anggota ASEAN tanpa kuota khusus.", answer: "Salah" },
+      { text: "Persaingan produk impor dari negara ASEAN berpotensi menekan industri dalam negeri apabila kualitas dan efisiensi produksi lokal rendah.", answer: "Benar" }
+    ],
+    explanation: "<strong>Kunci: Benar – Salah – Benar</strong><br><ul><li><strong>Pernyataan 1 (Benar):</strong> Pasar tenaga kerja terampil yang terbuka menuntut sertifikasi kompetensi dan peningkatan kualitas SDM Indonesia.</li><li><strong>Pernyataan 2 (Salah):</strong> MEA justru membuka peluang pasar ekspor yang lebih luas bagi produk unggulan UMKM Indonesia ke seluruh kawasan ASEAN.</li><li><strong>Pernyataan 3 (Benar):</strong> Masuknya produk luar dengan harga lebih murah dan mutu tinggi menjadi tantangan bagi produsen lokal yang kurang efisien.</li></ul>"
+  },
+  {
+    number: 9,
+    type: "PG",
+    cognitive: "C3",
+    topic: "Konsep & Bentuk Mobilitas Sosial",
+    stimulus: "Bu Mustika adalah seorang guru IPS di salah satu SMP di Kabupaten Sleman yang menjalankan tugas mengajar dan administrasi dengan penuh dedikasi serta meraih berbagai prestasi. Atas dedikasi dan kompetensinya, Bu Mustika diangkat menjadi kepala sekolah. Sementara itu, Pak Zaenuri yang telah menjabat kepala sekolah selama 8 tahun dipindahtugaskan oleh dinas pendidikan menjadi kepala sekolah di SMP lain.",
+    question: "Berdasarkan ilustrasi tersebut, bentuk mobilitas sosial yang dialami oleh Bu Mustika dan Pak Zaenuri secara berurutan adalah ....",
+    options: [
+      { key: "A", text: "mobilitas sosial vertikal ke bawah (social sinking) dan mobilitas sosial vertikal ke atas (social climbing)" },
+      { key: "B", text: "mobilitas sosial horizontal dan mobilitas sosial antargenerasi" },
+      { key: "C", text: "mobilitas sosial vertikal ke atas (social climbing) dan mobilitas sosial horizontal" },
+      { key: "D", text: "mobilitas sosial intragenerasi turun dan mobilitas sosial geografis" }
+    ],
+    answer: "C",
+    explanation: "<strong>Kunci: C</strong><br>Bu Mustika mengalami kenaikan kedudukan/jabatan dari guru menjadi kepala sekolah, sehingga termasuk <strong>mobilitas sosial vertikal ke atas (social climbing)</strong>. Sedangkan Pak Zaenuri berpindah sekolah namun tetap pada jabatan yang sederajat (kepala sekolah), sehingga mengalami <strong>mobilitas sosial horizontal</strong>."
+  },
+  {
+    number: 10,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Faktor Pendorong & Penghambat Mobilitas Sosial",
+    stimulus: "Mas'oed merupakan anak seorang petani kecil dengan keterbatasan ekonomi. Untuk mewujudkan cita-citanya melanjutkan pendidikan, ia merantau ke kota, berjualan koran pada pagi hari, dan bersekolah pada siang hari hingga berhasil lulus perguruan tinggi. Dengan ilmu bisnis yang dimilikinya, ia mengembangkan usaha dari kios kecil hingga memiliki empat cabang toko buku yang mempekerjakan lebih dari 200 karyawan.",
+    question: "Faktor pendorong utama yang memungkinkan terjadinya mobilitas sosial vertikal ke atas pada kisah Mas'oed adalah ....",
+    options: [
+      { key: "A", text: "faktor struktural karena adanya warisan kekayaan keluarga" },
+      { key: "B", text: "faktor individu berupa etos kerja keras dan pemanfaatan saluran pendidikan" },
+      { key: "C", text: "faktor diskriminasi kelas sosial yang membatasi akses ekonomi" },
+      { key: "D", text: "faktor kemiskinan struktural yang menghambat pertumbuhan usaha" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Kisah Mas'oed menunjukkan peran <strong>faktor individu</strong> (sikap pantang menyerah, kerja keras, dan kemauan maju) yang dipadukan dengan pemanfaatan <strong>lembaga pendidikan</strong> sebagai saluran mobilitas sosial (<em>social elevator</em>) untuk meningkatkan status sosial ekonominya."
+  },
+  {
+    number: 11,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Faktor Penghambat Mobilitas Sosial",
+    stimulus: "Di beberapa daerah terpencil yang minim akses jalan dan jaringan internet, masyarakat masih memegang teguh pandangan bahwa anak perempuan tidak perlu menempuh pendidikan tinggi karena nantinya hanya akan mengurus rumah tangga. Akibatnya, generasi muda di daerah tersebut sulit memperoleh pekerjaan dengan penghasilan lebih baik.",
+    question: "Dua faktor penghambat mobilitas sosial yang tampak pada kasus di atas adalah ....",
+    options: [
+      { key: "A", text: "situasi politik yang tidak stabil dan ledakan jumlah penduduk" },
+      { key: "B", text: "kemiskinan dan diskriminasi gender dalam akses pendidikan" },
+      { key: "C", text: "perubahan standar hidup dan perkembangan teknologi informasi" },
+      { key: "D", text: "kebebasan berorganisasi dan tingginya persaingan usaha" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Keterbatasan akses wilayah (kemiskinan/keterisolasian) serta pandangan budaya yang membatasi hak perempuan untuk memperoleh pendidikan tinggi merupakan bentuk <strong>diskriminasi (gender)</strong> yang menghambat mobilitas sosial vertikal."
+  },
+  {
+    number: 12,
+    type: "MENJODOHKAN",
+    cognitive: "C3",
+    topic: "Saluran-Saluran Mobilitas Sosial",
+    stimulus: "Setiap individu dapat melakukan gerak sosial naik melalui berbagai saluran lembaga kemasyarakatan yang tersedia di lingkungannya.",
+    question: "Jodohkan contoh peristiwa mobilitas sosial di sebelah kiri dengan saluran mobilitas sosial yang paling sesuai di sebelah kanan!",
+    pairs: [
+      { left: "1. Seorang anak buruh bangunan berhasil meraih beasiswa kedokteran hingga menjadi dokter spesialis.", right: "Lembaga Pendidikan" },
+      { left: "2. Seorang aktivis pemuda aktif memimpin organisasi kepemudaan hingga terpilih menjadi anggota DPRD.", right: "Organisasi Politik" },
+      { left: "3. Seorang perajin bambu bergabung dalam koperasi produsen sehingga produknya menembus pasar ekspor.", right: "Organisasi Ekonomi" }
+    ],
+    distractors: ["Lembaga Keagamaan"],
+    explanation: "<strong>Kunci: 1 → Lembaga Pendidikan, 2 → Organisasi Politik, 3 → Organisasi Ekonomi</strong><br><ul><li>Meraih gelar dokter spesialis melalui sekolah/perguruan tinggi menggunakan saluran <strong>Lembaga Pendidikan</strong>.</li><li>Meniti karier melalui partai/organisasi politik hingga menjadi anggota legislatif menggunakan saluran <strong>Organisasi Politik</strong>.</li><li>Mengembangkan usaha dan kesejahteraan melalui koperasi atau perusahaan menggunakan saluran <strong>Organisasi Ekonomi</strong>.</li></ul>"
+  },
+  {
+    number: 13,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Dampak Positif & Negatif Mobilitas Sosial",
+    stimulus: "Setelah dipromosikan menjadi manajer regional di sebuah perusahaan nasional, Pak Hendra bekerja lebih disiplin dan memotivasi rekan-rekannya untuk terus meningkatkan kompetensi. Namun di sisi lain, sebagian rekan kerjanya merasa iri dan menyebarkan rumor negatif, sementara Pak Hendra sendiri mengalami tekanan psikologis berat akibat target kerja yang jauh lebih tinggi.",
+    question: "Dampak negatif mobilitas sosial yang tercermin dari ilustrasi kasus Pak Hendra adalah ....",
+    options: [
+      { key: "A", text: "mendorong seseorang untuk lebih maju dan mempercepat tingkat perubahan sosial" },
+      { key: "B", text: "meningkatkan integrasi sosial di lingkungan tempat kerja" },
+      { key: "C", text: "memicu terjadinya konflik antarkelompok/rekan kerja dan gangguan psikologis (stres)" },
+      { key: "D", text: "menurunkan produktivitas perusahaan karena berkurangnya motivasi kerja" }
+    ],
+    answer: "C",
+    explanation: "<strong>Kunci: C</strong><br>Dalam buku teks IPS Kelas 8, mobilitas sosial memiliki dampak positif (mendorong seseorang untuk maju, mempercepat perubahan sosial, meningkatkan integrasi) sekaligus dampak negatif, yaitu <strong>terjadinya konflik</strong> (rasa iri/persaingan tidak sehat antarrekan) dan <strong>gangguan psikologis</strong> (kecemasan/stres akibat tanggung jawab baru)."
+  },
+  {
+    number: 14,
+    type: "PGK",
+    cognitive: "C4",
+    topic: "Pluralitas Masyarakat Indonesia (Agama, Budaya, Suku Bangsa, Pekerjaan)",
+    stimulus: "Masyarakat Indonesia dikenal sebagai masyarakat majemuk (plural) yang memiliki keberagaman agama, suku bangsa, budaya daerah, dan jenis pekerjaan. Perbedaan geografis antara wilayah pesisir, dataran rendah, dan pegunungan turut membentuk keragaman corak kehidupan masyarakat.",
+    question: "Manakah pernyataan yang tepat mengenai faktor penyebab dan wujud pluralitas masyarakat Indonesia? (Pilih dua jawaban yang benar)",
+    options: [
+      { key: "A", text: "Kondisi geografis Indonesia yang berbentuk negara kepulauan menyebabkan berkembangnya kebudayaan dan bahasa daerah yang beragam." },
+      { key: "B", text: "Perbedaan jenis pekerjaan antara petani, nelayan, pedagang, dan pekerja jasa membentuk stratifikasi yang memutus saling ketergantungan." },
+      { key: "C", text: "Letak Indonesia di jalur perdagangan internasional masa lampau mempermudah masuknya berbagai pengaruh agama dan kebudayaan dunia." },
+      { key: "D", text: "Pluralitas budaya daerah hanya dapat dipertahankan apabila setiap suku bangsa menutup diri dari interaksi dengan suku lain." }
+    ],
+    answer: ["A", "C"],
+    explanation: "<strong>Kunci: A dan C</strong><br><ul><li><strong>A benar:</strong> Isolasi geografis antarpulau mendorong masyarakat beradaptasi secara unik sehingga melahirkan ragam bahasa, adat, dan seni daerah.</li><li><strong>C benar:</strong> Posisi strategis di jalur perdagangan maritim menjadikan Nusantara tempat bertemunya berbagai agama (Hindu, Buddha, Islam, Kristen, Katolik, Konghucu) dan budaya.</li><li><strong>B salah:</strong> Perbedaan pekerjaan justru menciptakan saling ketergantungan (interdependensi) pemenuhan kebutuhan.</li><li><strong>D salah:</strong> Menutup diri justru menghambat pemerkayaan budaya nasional.</li></ul>"
+  },
+  {
+    number: 15,
+    type: "PG",
+    cognitive: "C3",
+    topic: "Peran & Fungsi Keragaman Budaya dalam Pembangunan Nasional",
+    stimulus: "Di Kabupaten Sleman dan Daerah Istimewa Yogyakarta, tradisi upacara adat seperti Sekaten, Merti Desa, serta seni pertunjukan tari klasik dan kerajinan batik terus dilestarikan. Kegiatan budaya tersebut rutin menarik kunjungan wisatawan domestik maupun mancanegara sehingga menggerakkan usaha kuliner, penginapan, dan cenderamata warga.",
+    question: "Berdasarkan ilustrasi tersebut, fungsi utama keragaman budaya daerah dalam pembangunan nasional adalah ....",
+    options: [
+      { key: "A", text: "menjadi daya tarik wisata yang mendorong pertumbuhan ekonomi kreatif dan pendapatan masyarakat" },
+      { key: "B", text: "menggantikan seluruh kegiatan ekonomi modern dengan sistem barter tradisional" },
+      { key: "C", text: "menyeragamkan seluruh adat istiadat daerah agar tidak terjadi perbedaan budaya" },
+      { key: "D", text: "membatasi masuknya wisatawan asing agar budaya lokal tetap terisolasi" }
+    ],
+    answer: "A",
+    explanation: "<strong>Kunci: A</strong><br>Keragaman budaya daerah berperan strategis sebagai daya tarik pariwisata budaya, sumber inovasi ekonomi kreatif, memperkaya kebudayaan nasional, serta memperkuat identitas bangsa."
+  },
+  {
+    number: 16,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Konflik dalam Kehidupan Sosial",
+    stimulus: "Rencana pembangunan jalan tol di sebuah wilayah memicu perbedaan pendapat antara pihak pengembang yang mengutamakan percepatan konektivitas ekonomi dengan sebagian warga yang khawatir kehilangan lahan pertanian produktif serta nilai ganti rugi yang dianggap belum sepadan.",
+    question: "Faktor utama penyebab terjadinya konflik sosial pada kasus tersebut adalah ....",
+    options: [
+      { key: "A", text: "perbedaan latar belakang ras dan keyakinan agama" },
+      { key: "B", text: "perbedaan kepentingan ekonomi dan pemanfaatan ruang" },
+      { key: "C", text: "perubahan nilai budaya akibat masuknya kesenian asing" },
+      { key: "D", text: "kurangnya jumlah tenaga kerja di sektor konstruksi" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Konflik tersebut bersumber dari <strong>perbedaan kepentingan</strong> antara kepentingan pembangunan infrastruktur transportasi dan kepentingan warga mempertahankan sumber penghidupan (lahan pertanian) serta kelayakan kompensasi."
+  },
+  {
+    number: 17,
+    type: "PG",
+    cognitive: "C3",
+    topic: "Cara Menangani Konflik Sosial",
+    stimulus: "Perselisihan batas lahan antarwarga di dua dusun sempat memanas dan hampir memicu bentrokan fisik. Kepala desa bersama tokoh masyarakat kemudian mempertemukan kedua belah pihak dalam forum musyawarah untuk mendengarkan duduk persoalan dan membantu merumuskan kesepakatan damai tanpa memaksakan keputusan.",
+    question: "Bentuk pengendalian konflik yang diterapkan oleh kepala desa dan tokoh masyarakat dalam kasus tersebut adalah ....",
+    options: [
+      { key: "A", text: "ajudikasi, karena sengketa diselesaikan melalui putusan hakim di pengadilan" },
+      { key: "B", text: "koersi, karena kedua belah pihak dipaksa tunduk menggunakan ancaman kekerasan" },
+      { key: "C", text: "mediasi, karena pihak ketiga bertindak sebagai penengah yang netral tanpa kewenangan memutus" },
+      { key: "D", text: "segregasi, karena warga kedua dusun dipisahkan agar tidak pernah bertemu kembali" }
+    ],
+    answer: "C",
+    explanation: "<strong>Kunci: C</strong><br><strong>Mediasi</strong> adalah cara penyelesaian konflik dengan menghadirkan pihak ketiga yang netral sebagai penasihat/penengah yang membantu mempertemukan pihak bertikai untuk mencapai kesepakatan secara sukarela (tidak memiliki wewenang mengambil keputusan mengikat seperti pada arbitrase)."
+  },
+  {
+    number: 18,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Integrasi Sosial & Faktor Pendorongnya",
+    stimulus: "Perhatikan pernyataan-pernyataan berikut:<br>1) Terciptanya kesepakatan bersama (konsensus) mengenai nilai dan norma dasar yang dijunjung tinggi.<br>2) Sikap etnosentrisme yang menganggap budaya kelompok sendiri paling unggul dibandingkan kelompok lain.<br>3) Adanya perkawinan campuran (amalgamasi) antarsuku bangsa yang mempererat ikatan kekerabatan.<br>4) Ketimpangan pembangunan ekonomi yang tajam antarwilayah di Indonesia.",
+    question: "Faktor yang mempercepat proses integrasi sosial dalam masyarakat majemuk ditunjukkan oleh nomor ....",
+    options: [
+      { key: "A", text: "1) dan 2)" },
+      { key: "B", text: "1) dan 3)" },
+      { key: "C", text: "2) dan 4)" },
+      { key: "D", text: "3) dan 4)" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Faktor pendorong/mempercepat integrasi sosial antara lain: homogenitas kelompok, besar kecilnya kelompok, mobilitas geografis, efektivitas komunikasi, konsensus nilai dan norma (nomor 1), serta amalgamasi/perkawinan campuran (nomor 3). Sebaliknya, etnosentrisme (2) dan ketimpangan ekonomi (4) justru menghambat integrasi sosial."
+  },
+  {
+    number: 19,
+    type: "BS",
+    cognitive: "C4",
+    topic: "Bentuk-Bentuk Integrasi Sosial",
+    stimulus: "Integrasi sosial dapat terwujud melalui tiga bentuk utama, yaitu integrasi normatif, integrasi fungsional, dan integrasi koersif.",
+    question: "Tentukan apakah setiap pernyataan berikut BENAR atau SALAH terkait bentuk integrasi sosial!",
+    statements: [
+      { text: "Integrasi normatif terjadi karena adanya norma-norma yang berlaku di masyarakat, seperti semboyan Bhinneka Tunggal Ika yang mempersatukan bangsa Indonesia.", answer: "Benar" },
+      { text: "Integrasi fungsional terbentuk karena adanya fungsi-fungsi tertentu dalam masyarakat yang saling melengkapi, misalnya suku Bugis yang ulung melaut dan suku Minang yang pandai berdagang.", answer: "Benar" },
+      { text: "Integrasi koersif merupakan integrasi yang tumbuh secara sukarela tanpa adanya kekuasaan atau aturan yang mengikat.", answer: "Salah" }
+    ],
+    explanation: "<strong>Kunci: Benar – Benar – Salah</strong><br><ul><li><strong>Pernyataan 1 (Benar):</strong> Integrasi normatif didasarkan pada norma dan nilai pemersatu masyarakat.</li><li><strong>Pernyataan 2 (Benar):</strong> Integrasi fungsional terbangun karena ketergantungan fungsi sosial ekonomi antarbagian masyarakat.</li><li><strong>Pernyataan 3 (Salah):</strong> Integrasi koersif justru terbentuk berdasarkan kekuasaan yang dimiliki penguasa (menggunakan tekanan/paksaan), bukan secara sukarela.</li></ul>"
+  },
+  {
+    number: 20,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Keunggulan & Keterbatasan Antarruang dalam Permintaan dan Penawaran",
+    stimulus: "Kabupaten Brebes di Jawa Tengah memiliki keunggulan kondisi tanah dan iklim yang sangat cocok untuk budidaya bawang merah sehingga menghasilkan panen berlimpah (surplus). Sebaliknya, wilayah perkotaan seperti Jakarta memiliki keterbatasan lahan pertanian tetapi memiliki tingkat permintaan (konsumsi) bawang merah yang sangat tinggi.",
+    question: "Hubungan antara keunggulan dan keterbatasan ruang tersebut terhadap aktivitas ekonomi antardaerah adalah ....",
+    options: [
+      { key: "A", text: "Brebes berperan sebagai daerah konsumen dan Jakarta berperan sebagai daerah produsen utama bawang merah" },
+      { key: "B", text: "terjadi interaksi perdagangan antardaerah berupa arus penawaran bawang merah dari Brebes untuk memenuhi permintaan di Jakarta" },
+      { key: "C", text: "harga bawang merah di Brebes menjadi jauh lebih mahal dibandingkan harga di Jakarta karena biaya distribusi" },
+      { key: "D", text: "Jakarta menghentikan seluruh impor pangan dari daerah penyangga untuk menekan inflasi" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Perbedaan potensi sumber daya antarruang menciptakan wilayah yang mengalami surplus produksi (penawaran) dan wilayah yang mengalami defisit (permintaan). Surplus bawang merah di Brebes mendorong terjadinya perdagangan antardaerah ke Jakarta yang membutuhkan pasokan komoditas tersebut."
+  },
+  {
+    number: 21,
+    type: "PG",
+    cognitive: "C3",
+    topic: "Peran Pelaku Ekonomi dalam Perekonomian",
+    stimulus: "Dalam kegiatan perekonomian nasional terdapat empat pelaku ekonomi utama: Rumah Tangga Keluarga/Konsumen (RTK), Rumah Tangga Produsen/Perusahaan (RTP), Rumah Tangga Pemerintah (RTG), dan Masyarakat Luar Negeri.",
+    question: "Peran utama Rumah Tangga Konsumen (RTK) dalam diagram interaksi antarpelaku ekonomi (circular flow diagram) adalah ....",
+    options: [
+      { key: "A", text: "menetapkan kebijakan tarif pajak dan menyalurkan subsidi bagi industri strategis" },
+      { key: "B", text: "menyediakan faktor-faktor produksi (tanah, tenaga kerja, modal, kewirausahaan) serta mengonsumsi barang dan jasa" },
+      { key: "C", text: "mengombinasikan faktor produksi untuk menghasilkan barang jadi dan mendistribusikannya ke pasar ekspor" },
+      { key: "D", text: "mengatur jumlah uang beredar dan mengawasi lalu lintas devisa antarnegara" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Rumah Tangga Konsumen (RTK) memiliki dua peran pokok, yaitu sebagai <strong>pemakai/konsumen</strong> barang dan jasa yang dihasilkan perusahaan, serta sebagai <strong>pemilik/penyedia faktor produksi</strong> (alam/tanah, tenaga kerja, modal, dan kewirausahaan) yang menerima balas jasa berupa sewa, upah/gaji, bunga, dan laba."
+  },
+  {
+    number: 22,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Perdagangan Antardaerah/Antarpulau dan Perdagangan Internasional",
+    stimulus: "<div class='table-wrap'><table class='stim-table'><thead><tr><th>Aspek Pembanding</th><th>Perdagangan Antarpulau</th><th>Perdagangan Internasional</th></tr></thead><tbody><tr><td>Wilayah Jangkauan</td><td>Dalam batas satu wilayah negara</td><td>Melintasi batas kedaulatan antarnegara</td></tr><tr><td>Alat Pembayaran</td><td>Mata uang nasional (Rupiah)</td><td>Valuta asing / Devisa</td></tr><tr><td>Regulasi &amp; Pajak</td><td>Hukum nasional, tanpa bea masuk</td><td>Hukum internasional, dikenai bea masuk/tarif</td></tr></tbody></table></div>",
+    question: "Berdasarkan tabel di atas, faktor utama yang menyebabkan perdagangan internasional memiliki tingkat kompleksitas dan biaya transaksi lebih tinggi dibandingkan perdagangan antarpulau adalah ....",
+    options: [
+      { key: "A", text: "penjual dan pembeli selalu bertatap muka langsung di pelabuhan tujuan" },
+      { key: "B", text: "adanya perbedaan mata uang (kurs), kebijakan tarif/bea masuk, dan standar mutu antarnegara" },
+      { key: "C", text: "perdagangan antarpulau tidak memerlukan sarana transportasi laut maupun udara" },
+      { key: "D", text: "barang yang diperdagangkan antarnegara tidak pernah dikenai pemeriksaan kepabeanan" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Perdagangan internasional melibatkan dua atau lebih negara dengan kedaulatan hukum, sistem mata uang, kebijakan tarif/bea masuk, serta standar kualitas produk yang berbeda sehingga memerlukan mekanisme konversi valuta asing (devisa) dan prosedur kepabeanan."
+  },
+  {
+    number: 23,
+    type: "PG",
+    cognitive: "C3",
+    topic: "Penguatan Ekonomi Maritim dan Agrikultur di Indonesia",
+    stimulus: "Sebagai negara kepulauan dengan garis pantai sangat panjang dan luas perairan mencapai dua pertiga wilayahnya, Indonesia memiliki potensi besar pada sektor kelautan. Namun, sebagian besar aktivitas ekonomi masyarakat pesisir masih terbatas pada penangkapan ikan skala kecil tanpa pengolahan lanjutan.",
+    question: "Kebijakan yang paling tepat untuk memperkuat ekonomi maritim Indonesia agar memberikan nilai tambah tinggi adalah ....",
+    options: [
+      { key: "A", text: "memfokuskan seluruh anggaran pembangunan hanya pada transportasi jalan darat di Pulau Jawa" },
+      { key: "B", text: "mengembangkan industri pengolahan hasil perikanan, modernisasi armada kapal, serta konektivitas pelabuhan tol laut" },
+      { key: "C", text: "mengizinkan kapal penangkap ikan asing beroperasi bebas di Zona Ekonomi Eksklusif tanpa izin" },
+      { key: "D", text: "mengonversi seluruh ekosistem hutan mangrove pesisir menjadi tambak udang intensif" }
+    ],
+    answer: "B",
+    explanation: "<strong>Kunci: B</strong><br>Penguatan ekonomi maritim mencakup pembangunan infrastruktur konektivitas laut (tol laut dan pelabuhan), modernisasi armada perikanan tangkap dan budidaya, pengembangan industri pengolahan hasil laut (hilirisasi), serta wisata bahari yang berkelanjutan."
+  },
+  {
+    number: 24,
+    type: "ISIAN",
+    cognitive: "C3",
+    topic: "Strategi Pengembangan Agrikultur di Indonesia",
+    stimulus: "Untuk meningkatkan produktivitas sektor pertanian secara berkelanjutan, pemerintah menerapkan strategi pengembangan agrikultur meliputi ekofarming (pertanian ramah lingkungan), perbaikan jaringan irigasi, serta distribusi pupuk dan benih unggul tepat sasaran.",
+    question: "Strategi pengembangan agrikultur yang dilakukan dengan cara meningkatkan budidaya sektor pertanian yang ramah lingkungan dan terintegrasi dengan kearifan lokal di setiap daerah disebut ....",
+    answer: ["ekofarming", "eco farming", "eco-farming"],
+    explanation: "<strong>Kunci: Ekofarming</strong><br><em>Ekofarming</em> adalah strategi peningkatan budidaya sektor pertanian yang ramah lingkungan dan terintegrasi dengan kearifan lokal di setiap daerah, antara lain melalui penggunaan pupuk organik dan pengendalian hama terpadu."
+  },
+  {
+    number: 25,
+    type: "PG",
+    cognitive: "C4",
+    topic: "Pendistribusian Kembali (Redistribusi) Pendapatan Nasional",
+    stimulus: "Ketimpangan distribusi pendapatan antara kelompok masyarakat berpenghasilan tinggi dan kelompok masyarakat berpenghasilan rendah dapat memicu kecemburuan sosial. Untuk mengatasi hal tersebut, pemerintah menjalankan program redistribusi pendapatan baik secara vertikal maupun horizontal.",
+    question: "Contoh program redistribusi pendapatan vertikal yang dijalankan pemerintah Indonesia untuk membantu masyarakat kurang mampu adalah ....",
+    options: [
+      { key: "A", text: "pemberian bantuan langsung tunai, Kartu Indonesia Pintar (KIP), dan subsidi energi yang didanai dari penerimaan pajak progresif" },
+      { key: "B", text: "penghapusan seluruh jenis pajak penghasilan bagi perusahaan multinasional besar" },
+      { key: "C", text: "pembatasan akses layanan kesehatan BPJS hanya bagi penduduk di kawasan perkotaan" },
+      { key: "D", text: "pemberian kredit bunga tinggi kepada pelaku usaha mikro dan petani kecil" }
+    ],
+    answer: "A",
+    explanation: "<strong>Kunci: A</strong><br><strong>Redistribusi vertikal</strong> merujuk pada transfer uang dari kelompok masyarakat mampu/kaya kepada kelompok masyarakat tidak mampu/miskin, yang wujud nyatanya adalah pemungutan pajak progresif untuk membiayai program jaminan sosial, KIP, PKH, dan subsidi tepat sasaran."
+  }
+  // [GELOMBANG BERIKUTNYA: TAMBAHKAN SOAL NOMOR 26–50 DI SINI]
+];
+
+let userAnswers = {};
+let isSubmitted = false;
+let fontScale = 1;
+
+// Timer state (100 minutes = 6000 seconds)
+const INITIAL_SECONDS = 100 * 60;
+let remainingSeconds = INITIAL_SECONDS;
+let timerInterval = null;
+let timerStarted = false;
+let timerPaused = false;
+
+function formatTime(sec) {
+  const m = Math.floor(sec / 60);
+  const s = sec % 60;
+  return String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0');
+}
+
+function updateTimerDisplay() {
+  const txt = formatTime(remainingSeconds);
+  document.getElementById('topTimer').textContent = txt;
+  document.getElementById('floatTimerText').textContent = txt;
+}
+
+function startTimerIfNeeded() {
+  if (timerStarted || isSubmitted) return;
+  timerStarted = true;
+  timerPaused = false;
+  document.getElementById('btnPauseTimer').textContent = 'Jeda';
+  timerInterval = setInterval(() => {
+    if (!timerPaused && !isSubmitted) {
+      if (remainingSeconds > 0) {
+        remainingSeconds--;
+        updateTimerDisplay();
+      } else {
+        clearInterval(timerInterval);
+        gradeAll();
+      }
+    }
+  }, 1000);
+}
+
+function togglePauseTimer() {
+  if (!timerStarted) {
+    startTimerIfNeeded();
+    return;
+  }
+  timerPaused = !timerPaused;
+  document.getElementById('btnPauseTimer').textContent = timerPaused ? 'Lanjut' : 'Jeda';
+}
+
+function resetTimer() {
+  clearInterval(timerInterval);
+  timerStarted = false;
+  timerPaused = false;
+  remainingSeconds = INITIAL_SECONDS;
+  document.getElementById('btnPauseTimer').textContent = 'Jeda';
+  updateTimerDisplay();
+}
+
+// Theme Switcher
+function setTheme(themeName) {
+  document.documentElement.setAttribute('data-theme', themeName);
+  try {
+    localStorage.setItem('asas_ips8_theme', themeName);
+  } catch (e) {}
+}
+
+(function initTheme() {
+  try {
+    const saved = localStorage.getItem('asas_ips8_theme');
+    if (saved) {
+      document.documentElement.setAttribute('data-theme', saved);
+      document.getElementById('themeSwitcher').value = saved;
+    }
+  } catch (e) {}
+})();
+
+// Font Scale
+function adjustFont(delta) {
+  if (delta === 0) {
+    fontScale = 1;
+  } else {
+    fontScale = Math.min(1.28, Math.max(0.86, +(fontScale + delta).toFixed(2)));
+  }
+  document.documentElement.style.setProperty('--font-scale', fontScale);
+}
+
+// Map Drawer Toggle
+function toggleMap() {
+  document.getElementById('mapDrawer').classList.toggle('open');
+}
+
+function renderMapGrid() {
+  const grid = document.getElementById('mapGrid');
+  grid.innerHTML = '';
+  const activeNums = new Set(QUESTIONS_DATA.map(q => q.number));
+  for (let i = 1; i <= TOTAL_PACKET_QUESTIONS; i++) {
+    const btn = document.createElement('button');
+    btn.type = 'button';
+    btn.className = 'map-num';
+    btn.id = 'map-btn-' + i;
+    btn.textContent = i;
+    if (!activeNums.has(i)) {
+      btn.classList.add('pending-wave');
+      btn.title = 'Soal Nomor ' + i + ' tersedia pada Gelombang 2';
+    } else {
+      btn.onclick = () => {
+        const el = document.getElementById('q-card-' + i);
+        if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      };
+    }
+    grid.appendChild(btn);
+  }
+}
+
+function isQuestionAnswered(q) {
+  const ans = userAnswers[q.number];
+  if (ans === undefined || ans === null) return false;
+  if (q.type === 'PG') return ans !== '';
+  if (q.type === 'PGK') return Array.isArray(ans) && ans.length > 0;
+  if (q.type === 'MENJODOHKAN') {
+    return Object.keys(ans).length === q.pairs.length && Object.values(ans).every(v => v !== '');
+  }
+  if (q.type === 'BS') {
+    return Object.keys(ans).length === q.statements.length && Object.values(ans).every(v => v !== '');
+  }
+  if (q.type === 'ISIAN') return String(ans).trim().length > 0;
+  return false;
+}
+
+function updateProgressUI() {
+  let count = 0;
+  QUESTIONS_DATA.forEach(q => {
+    const answered = isQuestionAnswered(q);
+    if (answered) count++;
+    const mapBtn = document.getElementById('map-btn-' + q.number);
+    if (mapBtn && !isSubmitted) {
+      mapBtn.classList.toggle('terisi', answered);
+    }
+  });
+  document.getElementById('answeredCount').textContent = count;
+}
+
+function renderQuestions() {
+  const container = document.getElementById('questionsContainer');
+  container.innerHTML = '';
+
+  QUESTIONS_DATA.forEach(q => {
+    const card = document.createElement('article');
+    card.className = 'q-card';
+    card.id = 'q-card-' + q.number;
+
+    const typeLabelMap = {
+      'PG': 'Pilihan Ganda (PG)',
+      'PGK': 'Pilihan Ganda Kompleks (PGK)',
+      'MENJODOHKAN': 'Menjodohkan',
+      'BS': 'Benar – Salah (B-S)',
+      'ISIAN': 'Isian Singkat'
+    };
+
+    let html = `
+      <div class="q-meta">
+        <span class="q-num-badge">Soal No. ${q.number}</span>
+        <div class="q-tags">
+          <span class="tag-pill">${typeLabelMap[q.type] || q.type}</span>
+          <span class="tag-pill">Level ${q.cognitive}</span>
+          <span class="tag-pill">${q.topic}</span>
+        </div>
+      </div>
+    `;
+
+    if (q.stimulus) {
+      html += `<div class="stimulus-box">${q.stimulus}</div>`;
+    }
+
+    html += `<div class="q-stem">${q.question}</div>`;
+
+    if (q.type === 'PG') {
+      html += `<div class="options-list" id="opts-${q.number}">`;
+      q.options.forEach(opt => {
+        html += `
+          <div class="opt-card" id="opt-${q.number}-${opt.key}" onclick="selectPG(${q.number}, '${opt.key}')" role="button" tabindex="0">
+            <span class="opt-key">${opt.key}</span>
+            <div class="opt-text">${opt.text}</div>
+          </div>
+        `;
+      });
+      html += `</div>`;
+    } else if (q.type === 'PGK') {
+      html += `<div class="q-instruction">Petunjuk: Pilih lebih dari satu jawaban yang benar.</div>`;
+      html += `<div class="options-list" id="opts-${q.number}">`;
+      q.options.forEach(opt => {
+        html += `
+          <div class="opt-card" id="opt-${q.number}-${opt.key}" onclick="togglePGK(${q.number}, '${opt.key}')" role="button" tabindex="0">
+            <span class="opt-key">✓</span>
+            <div class="opt-text"><strong>${opt.key}.</strong> ${opt.text}</div>
+          </div>
+        `;
+      });
+      html += `</div>`;
+    } else if (q.type === 'MENJODOHKAN') {
+      const allChoices = [...q.pairs.map(p => p.right), ...(q.distractors || [])];
+      // Deterministic shuffle per question number
+      const shuffled = [...allChoices].sort((a, b) => ((a.length * 7 + q.number) % 11) - ((b.length * 7 + q.number) % 11));
+      html += `<div class="match-list">`;
+      q.pairs.forEach((pair, idx) => {
+        html += `
+          <div class="match-row" id="match-row-${q.number}-${idx}">
+            <div class="match-left">${pair.left}</div>
+            <select class="match-select" id="match-sel-${q.number}-${idx}" onchange="selectMatch(${q.number}, ${idx}, this.value)">
+              <option value="">-- Pilih Pasangan --</option>
+              ${shuffled.map(c => `<option value="${c}">${c}</option>`).join('')}
+            </select>
+          </div>
+        `;
+      });
+      html += `</div>`;
+    } else if (q.type === 'BS') {
+      html += `<div class="match-list">`;
+      q.statements.forEach((st, idx) => {
+        html += `
+          <div class="bs-row" id="bs-row-${q.number}-${idx}">
+            <div class="bs-text">${idx + 1}. ${st.text}</div>
+            <div class="bs-btns">
+              <button type="button" class="bs-btn" id="bs-btn-${q.number}-${idx}-Benar" onclick="selectBS(${q.number}, ${idx}, 'Benar')">Benar</button>
+              <button type="button" class="bs-btn" id="bs-btn-${q.number}-${idx}-Salah" onclick="selectBS(${q.number}, ${idx}, 'Salah')">Salah</button>
+            </div>
+          </div>
+        `;
+      });
+      html += `</div>`;
+    } else if (q.type === 'ISIAN') {
+      html += `
+        <input type="text" class="isian-input" id="isian-${q.number}" placeholder="Ketik jawaban singkat Anda di sini..." oninput="inputIsian(${q.number}, this.value)">
+      `;
+    }
+
+    html += `<div class="explanation-box" id="exp-${q.number}">${q.explanation}</div>`;
+    card.innerHTML = html;
+    container.appendChild(card);
+  });
+}
+
+function selectPG(num, key) {
+  if (isSubmitted) return;
+  startTimerIfNeeded();
+  userAnswers[num] = key;
+  const q = QUESTIONS_DATA.find(item => item.number === num);
+  q.options.forEach(opt => {
+    const el = document.getElementById(`opt-${num}-${opt.key}`);
+    if (el) el.classList.toggle('selected', opt.key === key);
+  });
+  updateProgressUI();
+}
+
+function togglePGK(num, key) {
+  if (isSubmitted) return;
+  startTimerIfNeeded();
+  if (!Array.isArray(userAnswers[num])) userAnswers[num] = [];
+  const idx = userAnswers[num].indexOf(key);
+  if (idx === -1) {
+    userAnswers[num].push(key);
+  } else {
+    userAnswers[num].splice(idx, 1);
+  }
+  const el = document.getElementById(`opt-${num}-${key}`);
+  if (el) el.classList.toggle('selected', userAnswers[num].includes(key));
+  updateProgressUI();
+}
+
+function selectMatch(num, idx, val) {
+  if (isSubmitted) return;
+  startTimerIfNeeded();
+  if (!userAnswers[num]) userAnswers[num] = {};
+  userAnswers[num][idx] = val;
+  const row = document.getElementById(`match-row-${num}-${idx}`);
+  if (row) row.classList.toggle('selected', val !== '');
+  updateProgressUI();
+}
+
+function selectBS(num, idx, val) {
+  if (isSubmitted) return;
+  startTimerIfNeeded();
+  if (!userAnswers[num]) userAnswers[num] = {};
+  userAnswers[num][idx] = val;
+  ['Benar', 'Salah'].forEach(opt => {
+    const btn = document.getElementById(`bs-btn-${num}-${idx}-${opt}`);
+    if (btn) btn.classList.toggle('active', opt === val);
+  });
+  updateProgressUI();
+}
+
+function inputIsian(num, val) {
+  if (isSubmitted) return;
+  startTimerIfNeeded();
+  userAnswers[num] = val;
+  updateProgressUI();
+}
+
+function gradeAll() {
+  isSubmitted = true;
+  clearInterval(timerInterval);
+
+  let totalScorePoints = 0;
+  let fullCorrectCount = 0;
+  let partialCount = 0;
+  let wrongCount = 0;
+
+  QUESTIONS_DATA.forEach(q => {
+    const card = document.getElementById('q-card-' + q.number);
+    const mapBtn = document.getElementById('map-btn-' + q.number);
+    const expBox = document.getElementById('exp-' + q.number);
+    if (expBox) expBox.classList.add('show');
+
+    let itemRatio = 0; // 0 to 1
+
+    if (q.type === 'PG') {
+      const chosen = userAnswers[q.number];
+      q.options.forEach(opt => {
+        const el = document.getElementById(`opt-${q.number}-${opt.key}`);
+        if (!el) return;
+        el.classList.remove('selected');
+        if (opt.key === q.answer) {
+          el.classList.add('res-correct');
+        } else if (opt.key === chosen && chosen !== q.answer) {
+          el.classList.add('res-wrong');
+        }
+      });
+      if (chosen === q.answer) itemRatio = 1;
+    } else if (q.type === 'PGK') {
+      const chosenArr = Array.isArray(userAnswers[q.number]) ? userAnswers[q.number] : [];
+      const correctSet = new Set(q.answer);
+      let hits = 0;
+      let falsePicks = 0;
+
+      q.options.forEach(opt => {
+        const el = document.getElementById(`opt-${q.number}-${opt.key}`);
+        if (!el) return;
+        el.classList.remove('selected');
+        const isRight = correctSet.has(opt.key);
+        const isPicked = chosenArr.includes(opt.key);
+        if (isRight) {
+          el.classList.add('res-correct');
+          if (isPicked) hits++;
+        } else if (isPicked) {
+          el.classList.add('res-wrong');
+          falsePicks++;
+        }
+      });
+
+      if (hits === correctSet.size && falsePicks === 0) {
+        itemRatio = 1;
+      } else if (hits > 0 && falsePicks === 0) {
+        itemRatio = hits / correctSet.size;
+      } else {
+        itemRatio = 0;
+      }
+    } else if (q.type === 'MENJODOHKAN') {
+      const ansObj = userAnswers[q.number] || {};
+      let hits = 0;
+      q.pairs.forEach((pair, idx) => {
+        const row = document.getElementById(`match-row-${q.number}-${idx}`);
+        const sel = document.getElementById(`match-sel-${q.number}-${idx}`);
+        if (sel) sel.disabled = true;
+        if (row) row.classList.remove('selected');
+        if (ansObj[idx] === pair.right) {
+          hits++;
+          if (row) row.classList.add('res-correct');
+        } else {
+          if (row) row.classList.add('res-wrong');
+        }
+      });
+      itemRatio = hits / q.pairs.length;
+    } else if (q.type === 'BS') {
+      const ansObj = userAnswers[q.number] || {};
+      let hits = 0;
+      q.statements.forEach((st, idx) => {
+        const row = document.getElementById(`bs-row-${q.number}-${idx}`);
+        ['Benar', 'Salah'].forEach(opt => {
+          const b = document.getElementById(`bs-btn-${q.number}-${idx}-${opt}`);
+          if (b) b.disabled = true;
+        });
+        if (ansObj[idx] === st.answer) {
+          hits++;
+          if (row) row.classList.add('res-correct');
+        } else {
+          if (row) row.classList.add('res-wrong');
+        }
+      });
+      itemRatio = hits / q.statements.length;
+    } else if (q.type === 'ISIAN') {
+      const inp = document.getElementById(`isian-${q.number}`);
+      const rawVal = String(userAnswers[q.number] || '').trim().toLowerCase();
+      const accepted = q.answer.map(a => a.toLowerCase());
+      if (inp) inp.disabled = true;
+      if (accepted.includes(rawVal)) {
+        itemRatio = 1;
+        if (inp) {
+          inp.style.borderColor = 'var(--correct-border)';
+          inp.style.background = 'var(--correct-bg)';
+        }
+      } else {
+        itemRatio = 0;
+        if (inp) {
+          inp.style.borderColor = 'var(--wrong-border)';
+          inp.style.background = 'var(--wrong-bg)';
+        }
+      }
+    }
+
+    totalScorePoints += itemRatio;
+    if (mapBtn) mapBtn.classList.remove('terisi');
+
+    if (itemRatio === 1) {
+      fullCorrectCount++;
+      if (card) card.classList.add('card-correct');
+      if (mapBtn) mapBtn.classList.add('benar');
+    } else if (itemRatio > 0) {
+      partialCount++;
+      if (card) card.classList.add('card-partial');
+      if (mapBtn) mapBtn.classList.add('kurang');
+    } else {
+      wrongCount++;
+      if (card) card.classList.add('card-wrong');
+      if (mapBtn) mapBtn.classList.add('salah');
+    }
+  });
+
+  const finalGrade = Math.round((totalScorePoints / QUESTIONS_DATA.length) * 100);
+  document.getElementById('statScore').textContent = finalGrade;
+  document.getElementById('statCorrect').textContent = fullCorrectCount;
+  document.getElementById('statPartial').textContent = partialCount;
+  document.getElementById('statWrong').textContent = wrongCount;
+
+  const panel = document.getElementById('scorePanel');
+  panel.classList.add('show');
+  panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+// Draggable Floating Timer
+(function initDraggableTimer() {
+  const el = document.getElementById('floatingTimer');
+  let isDragging = false;
+  let startX = 0, startY = 0, origLeft = 0, origTop = 0;
+
+  el.addEventListener('pointerdown', (e) => {
+    isDragging = true;
+    el.setPointerCapture(e.pointerId);
+    const rect = el.getBoundingClientRect();
+    startX = e.clientX;
+    startY = e.clientY;
+    origLeft = rect.left;
+    origTop = rect.top;
+    el.style.right = 'auto';
+    el.style.bottom = 'auto';
+    el.style.left = origLeft + 'px';
+    el.style.top = origTop + 'px';
+  });
+
+  el.addEventListener('pointermove', (e) => {
+    if (!isDragging) return;
+    const dx = e.clientX - startX;
+    const dy = e.clientY - startY;
+    const maxLeft = window.innerWidth - el.offsetWidth - 4;
+    const maxTop = window.innerHeight - el.offsetHeight - 4;
+    const newLeft = Math.min(Math.max(4, origLeft + dx), maxLeft);
+    const newTop = Math.min(Math.max(4, origTop + dy), maxTop);
+    el.style.left = newLeft + 'px';
+    el.style.top = newTop + 'px';
+  });
+
+  el.addEventListener('pointerup', (e) => {
+    isDragging = false;
+    el.releasePointerCapture(e.pointerId);
+  });
+})();
+
+// Initialize App
+renderMapGrid();
+renderQuestions();
+updateProgressUI();
+updateTimerDisplay();
+</script>
+</body>
+</html>
